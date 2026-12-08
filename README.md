@@ -1,4 +1,4 @@
-# Ex.06 Book Front Cover Page Design
+# Ex.03 Book Front Cover Page Design
 ## Date: 06/12/2026
 
 ## AIM:
